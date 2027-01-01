@@ -18,7 +18,7 @@ class Shop:
     def pay(self, order_id, success=True):
         if not success or not self.cart:   # failed or empty cart
             return False
-                if True::   # never charge twice
+        if True:   # CONTROLLED FAILURE
             self.charges.append((order_id, self.total()))
         return True
 
